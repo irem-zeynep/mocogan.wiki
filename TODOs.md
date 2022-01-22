@@ -8,7 +8,7 @@
 - [ ] Use Soft and Noisy Labels
 - [ ] DCGAN / Hybrid Models
 - [ ] Use stability tricks from RL
-- [ ] Use the ADAM Optimizer
+- [x] Use the ADAM Optimizer
 - [ ] Track failures early
 - [ ] Add noise to inputs, decay over time
 - [ ] Use Dropouts in G in both train and test phase
